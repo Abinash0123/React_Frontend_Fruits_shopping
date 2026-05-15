@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* PAGE */
+.orders-page {
+  padding: 30px;
+  background-color: #f5f6fa;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* HEADER */
+.orders-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.orders-header h2 {
+  color: #333;
+}
+
+/* CLEAR BUTTON */
+.clear-btn {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.clear-btn:hover {
+  background-color: darkred;
+}
+
+/* ORDER CARD */
+.order-card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.order-card:hover {
+  transform: translateY(-5px);
+}
+
+/* TOP SECTION */
+.order-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* TEXT */
+.order-card p {
+  margin: 5px 0;
+  color: #444;
+}
+
+/* TOTAL */
+.order-top h3 {
+  color: #ff6600;
+}
+
+/* ITEMS SECTION */
+.items-section {
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+}
+
+.items-section p {
+  font-size: 14px;
+  color: #666;
+}
+
+/* ACTIONS */
+.order-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 15px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* STATUS BADGE */
+.order-status {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  color: white;
+}
+
+/* STATUS COLORS */
+.status-pending {
+  background-color: orange;
+}
+
+.status-success {
+  background-color: green;
+}
+
+/* SELECT DROPDOWN */
+.order-actions select {
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background-color: #cc0000;
+}
+
+/* EMPTY TEXT */
+.empty-text {
+  color: gray;
+  font-size: 16px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .order-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .order-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

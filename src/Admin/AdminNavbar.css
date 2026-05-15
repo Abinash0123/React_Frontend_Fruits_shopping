@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* ========================= */
+/* ADMIN NAVBAR */
+/* ========================= */
+.admin-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #000814;
+  padding: 10px 30px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* LOGO */
+.admin-logo-img {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+/* NAV LINKS */
+.admin-nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.admin-nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.admin-nav-links li a:hover {
+  color: #ff6600;
+}
+
+/* ========================= */
+/* DROPDOWN */
+/* ========================= */
+.admin-dropdown {
+  position: relative;
+}
+
+.admin-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #ffffff;
+  list-style: none;
+  padding: 10px 0;
+  margin: 0;
+  min-width: 160px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  display: none;
+  z-index: 999;
+  border-radius: 6px;
+}
+
+.admin-dropdown-menu li {
+  padding: 8px 15px;
+}
+
+.admin-dropdown-menu li a {
+  color: #333;
+  text-decoration: none;
+  display: block;
+  font-size: 14px;
+}
+
+.admin-dropdown-menu li:hover {
+  background-color: #f2f2f2;
+}
+
+/* SHOW DROPDOWN */
+.admin-dropdown:hover .admin-dropdown-menu {
+  display: block;
+}
+
+/* ========================= */
+/* BUTTONS */
+/* ========================= */
+.admin-nav-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.admin-logout-btn {
+  background-color: #ff6600;
+  border: none;
+  padding: 8px 15px;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.admin-logout-btn:hover {
+  background-color: #e65c00;
+}
+
+/* ========================= */
+/* SEARCH BAR (OPTIONAL) */
+/* ========================= */
+.admin-search-bar {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border-radius: 20px;
+  padding: 5px 10px;
+  margin: 0 1rem;
+  border: 1px solid #ddd;
+}
+
+.admin-search-bar input {
+  border: none;
+  outline: none;
+  padding: 6px 10px;
+  width: 180px;
+  font-size: 14px;
+  border-radius: 20px;
+}
+
+.admin-search-bar button {
+  background: none;
+  border: none;
+  color: #333;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* ========================= */
+/* HAMBURGER */
+/* ========================= */
+.admin-menu-icon {
+  display: none;
+  font-size: 28px;
+  color: white;
+  cursor: pointer;
+}
+
+/* ========================= */
+/* MOBILE RESPONSIVE */
+/* ========================= */
+@media (max-width: 768px) {
+
+  .admin-menu-icon {
+    display: block;
+  }
+
+  .admin-nav-links {
+    position: absolute;
+    top: 70px;
+    left: -100%;
+    flex-direction: column;
+    background-color: #000814;
+    width: 100%;
+    text-align: center;
+    transition: 0.3s;
+    padding: 20px 0;
+  }
+
+  .admin-nav-links.active {
+    left: 0;
+  }
+
+  .admin-nav-links li {
+    margin: 15px 0;
+  }
+
+  /* Disable hover dropdown */
+  .admin-dropdown:hover .admin-dropdown-menu {
+    display: none;
+  }
+
+  .admin-dropdown-menu {
+    position: static;
+    background: none;
+    box-shadow: none;
+  }
+
+  .admin-dropdown-menu li a {
+    color: white;
+  }
+
+  /* Hide search & buttons */
+  .admin-search-bar {
+    display: none;
+  }
+
+  .admin-nav-buttons {
+    display: none;
+  }
+}

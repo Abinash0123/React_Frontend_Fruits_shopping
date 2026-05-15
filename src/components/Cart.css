@@ -1,0 +1,296 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+
+.cart-hero {
+  background-color: #3e5560;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.cart-hero p {
+  color: orange;
+  letter-spacing: 5px;
+  font-size: 12px;
+}
+
+.cart-hero h1 {
+  font-size: 40px;
+  margin-top: 10px;
+}
+
+/* ========================= */
+/* PAGE */
+/* ========================= */
+
+.cart-page {
+  padding: 40px;
+  background: #f5f6fa;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+.cart-container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+/* ========================= */
+/* TABLE */
+/* ========================= */
+
+.cart-table {
+  flex: 2;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.cart-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.cart-table th {
+  background: #3e5560;
+  color: white;
+  padding: 12px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.cart-table td {
+  text-align: center;
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+  white-space: nowrap;
+}
+
+.cart-table img {
+  width: 60px;
+  border-radius: 5px;
+}
+
+.cart-table input {
+  width: 60px;
+  padding: 5px;
+  text-align: center;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* REMOVE BUTTON */
+
+.cart-table td:first-child {
+  cursor: pointer;
+  color: red;
+  font-weight: bold;
+}
+
+/* ========================= */
+/* SUMMARY */
+/* ========================= */
+
+.cart-summary {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  height: fit-content;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  min-width: 280px;
+}
+
+.cart-summary table {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.cart-summary td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.cart-summary tr:last-child td {
+  font-weight: bold;
+  color: #ff6600;
+}
+
+/* ========================= */
+/* BUTTONS */
+/* ========================= */
+
+.cart-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.checkout-btn {
+  width: 100%;
+  background: #ff6600;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.checkout-btn:hover {
+  background: #e65c00;
+}
+
+/* ========================= */
+/* EMPTY CART */
+/* ========================= */
+
+.cart-table td[colspan] {
+  padding: 30px;
+  font-size: 18px;
+  color: gray;
+}
+
+/* ========================= */
+/* TABLET */
+/* ========================= */
+
+@media (max-width: 992px) {
+
+  .cart-container {
+    flex-direction: column;
+  }
+
+  .cart-summary {
+    width: 100%;
+  }
+
+}
+
+/* ========================= */
+/* MOBILE */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+  body {
+    overflow-x: hidden;
+  }
+
+  .cart-page {
+    padding: 15px;
+  }
+
+  .cart-hero {
+    padding: 45px 15px;
+  }
+
+  .cart-hero h1 {
+    font-size: 32px;
+  }
+
+  .cart-hero p {
+    letter-spacing: 3px;
+    font-size: 11px;
+  }
+
+  .cart-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  /* TABLE */
+
+  .cart-table {
+    padding: 10px;
+    overflow-x: auto;
+  }
+
+  .cart-table table {
+    min-width: 650px;
+  }
+
+  .cart-table th {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .cart-table td {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .cart-table img {
+    width: 50px;
+  }
+
+  .cart-table input {
+    width: 50px;
+    font-size: 14px;
+  }
+
+  /* SUMMARY */
+
+  .cart-summary {
+    width: 100%;
+    padding: 18px;
+    min-width: 100%;
+  }
+
+  .cart-summary td {
+    font-size: 15px;
+    padding: 10px;
+  }
+
+  /* BUTTON */
+
+  .checkout-btn {
+    width: 100%;
+    padding: 14px;
+    font-size: 15px;
+  }
+
+}
+
+/* ========================= */
+/* SMALL MOBILE */
+/* ========================= */
+
+@media (max-width: 480px) {
+
+  .cart-page {
+    padding: 10px;
+  }
+
+  .cart-hero h1 {
+    font-size: 26px;
+  }
+
+  .cart-hero p {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .cart-table {
+    padding: 8px;
+  }
+
+  .cart-summary {
+    padding: 15px;
+  }
+
+  .checkout-btn {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+}

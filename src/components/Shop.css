@@ -1,0 +1,155 @@
+/* HERO */
+.shop-hero {
+  background: #3e5259;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.shop-hero p {
+  color: orange;
+  letter-spacing: 3px;
+  font-size: 14px;
+}
+
+.shop-hero h1 {
+  font-size: 48px;
+  margin-top: 10px;
+}
+
+/* ================= SEARCH BAR ================= */
+.search-container {
+  max-width: 400px;
+  margin: 40px auto;
+  display: flex;
+  align-items: center;
+  border: 2px solid #ddd;
+  border-radius: 30px;
+  padding: 10px 15px;
+  background: white;
+}
+
+.search-icon {
+  color: #888;
+  margin-right: 10px;
+}
+
+.search-container input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 15px;
+}
+
+/* ================= PRODUCTS ================= */
+.product-section {
+  padding: 40px 10%;
+}
+
+.product-section h2 {
+  margin-bottom: 25px;
+  color: green;
+  font-size: 50px;
+  position: relative;
+  display: inline-block; /* important */
+}
+
+/* UNDERLINE */
+.product-section h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(to right, orange, green);
+  margin: 10px auto 0;
+  border-radius: 10px;
+}
+
+/* GRID (4 PER ROW) */
+.products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+}
+
+/* CARD */
+.product-card {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+}
+
+/* IMAGE */
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* NAME */
+.product-card h3 {
+  margin: 12px 0 6px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #222;
+}
+
+/* PRICE */
+.price {
+  color: #2e7d32;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* BUTTON */
+.product-card button {
+  background: #ff6a00;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.product-card button:hover {
+  background: #e65100;
+}
+
+/* NO RESULT */
+.no-result {
+  text-align: center;
+  grid-column: span 4;
+  color: #999;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  .products {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .shop-hero h1 {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .products {
+    grid-template-columns: 1fr;
+  }
+}

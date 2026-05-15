@@ -1,0 +1,275 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #000814;
+  padding: 10px 30px;
+  font-family: sans-serif;
+}
+
+/* LOGO */
+.logo-img {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+/* NAV LINKS */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  align-items: center;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: violet;
+}
+
+/* BUTTONS */
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+/* SIGN IN */
+.signin {
+  color: white;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 16px;
+}
+
+.signin:hover {
+  color: orangered;
+}
+
+/* SIGNUP IMAGE */
+.signup-image-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin-left: 10px;
+}
+
+.signup-img {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  transition: transform 0.2s ease;
+}
+
+.signup-img:hover {
+  transform: scale(1.1);
+}
+
+/* PROFILE ICON */
+.profile-icon {
+  background-color: white;
+  color: #f25c3b;
+  border: 2px solid #f25c3b;
+  padding: 6px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 20px;
+  transition: 0.3s ease;
+}
+
+.profile-icon:hover {
+  background-color: #f25c3b;
+  color: white;
+}
+
+/* SEARCH BAR */
+.search-bar {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border-radius: 20px;
+  padding: 5px 10px;
+  margin: 0 1rem;
+  border: 1px solid #ddd;
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  padding: 6px 10px;
+  width: 180px;
+  font-size: 14px;
+  border-radius: 20px;
+}
+
+.search-bar button {
+  background: none;
+  border: none;
+  color: #333;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* ========================= */
+/* DROPDOWN MENU (NEW ADD) */
+/* ========================= */
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #ffffff;
+  list-style: none;
+  padding: 10px 0;
+  margin: 0;
+  min-width: 160px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  display: none;
+  z-index: 999;
+  border-radius: 6px;
+}
+
+.dropdown-menu li {
+  padding: 8px 15px;
+}
+
+.dropdown-menu li a {
+  color: #333;
+  text-decoration: none;
+  display: block;
+  font-size: 14px;
+}
+
+.dropdown-menu li:hover {
+  background-color: #f2f2f2;
+}
+
+/* SHOW ON HOVER */
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+/* HAMBURGER */
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  color: white;
+  cursor: pointer;
+}
+
+/* ========================= */
+/* MOBILE RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    position: relative;
+    z-index: 1000;
+  }
+
+  /* HAMBURGER */
+  .menu-icon {
+    display: block;
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+    z-index: 1100;
+  }
+
+  /* NAV MENU */
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: -100%;
+    flex-direction: column;
+    background-color: #000814;
+    width: 100%;
+    text-align: center;
+    transition: 0.3s ease;
+    padding: 20px 0;
+    z-index: 999;
+    gap: 0;
+  }
+
+  .nav-links.active {
+    left: 0;
+  }
+
+  .nav-links li {
+    margin: 15px 0;
+    position: relative;
+  }
+
+  /* MOBILE DROPDOWN */
+
+  .dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #ffffff;
+    min-width: 180px;
+    border-radius: 6px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    padding: 10px 0;
+    display: none;
+    z-index: 9999;
+  }
+
+  .dropdown-menu li {
+    padding: 8px 15px;
+    margin: 0;
+  }
+
+  .dropdown-menu li a {
+    color: #333;
+    font-size: 14px;
+    display: block;
+  }
+
+  .dropdown-menu li:hover {
+    background-color: #f2f2f2;
+  }
+
+  /* SHOW DROPDOWN ON HOVER */
+
+  .dropdown:hover .dropdown-menu {
+    display: block;
+  }
+
+  /* HIDE SEARCH BAR */
+
+  .search-bar {
+    display: none;
+  }
+
+  /* HIDE BUTTONS */
+
+  .nav-buttons {
+    display: none;
+  }
+}
