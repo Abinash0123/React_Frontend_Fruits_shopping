@@ -1,7 +1,7 @@
 
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import { FiLogIn, FiUser, FiSearch, FiMenu, FiX } from "react-icons/fi";
+import { FiLogIn, FiSearch, FiMenu, FiX } from "react-icons/fi";
 import SignupIcon from "../assets/img/register.png";
 import Logo from "../assets/img/logo.png";
 import "./Navbar.css";

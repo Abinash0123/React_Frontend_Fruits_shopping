@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { FiLogOut, FiMenu, FiX } from "react-icons/fi";
-import Logo from "../assets/img/logo.png";
+
 import "./AdminNavbar.css";
 
 function AdminNavbar() {
@@ -10,10 +10,7 @@ function AdminNavbar() {
   return (
     <div className="admin-navbar">
 
-      {/* Logo */}
-      {/* <Link to="/admin" className="admin-logo">
-        <img src={Logo} alt="Admin Logo" className="admin-logo-img" />
-      </Link> */}
+    
 
       {/* Hamburger */}
       <div className="admin-menu-icon" onClick={() => setMenuOpen(!menuOpen)}>
